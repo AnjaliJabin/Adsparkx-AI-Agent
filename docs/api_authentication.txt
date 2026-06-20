@@ -1,0 +1,8 @@
+API Authentication
+
+Authentication failures may occur due to:
+- Invalid API key
+- Expired token
+- Missing authorization header
+
+Verify credentials and regenerate keys if needed.

@@ -1,0 +1,5 @@
+Billing Policy
+
+Refund requests require billing team review.
+
+Billing disputes should be escalated to a human support representative.
